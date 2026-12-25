@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="branding/logo/logo.png" alt="MINECRAFT_CT_AI" width="200">
+  <img src="/branding/logo.png" alt="MINECRAFT_CT_AI" width="200">
 </p>
 
 <h1 align="center">MINECRAFT_CT_AI</h1>
