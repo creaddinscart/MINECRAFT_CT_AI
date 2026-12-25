@@ -1,6 +1,4 @@
-<p align="center">
- ![MINECRAFT CT AI LOGO](https://raw.githubusercontent.com/creaddinscart/MINECRAFT_CT_AI/refs/heads/main/branding/logo.png)
-</p>
+![MINECRAFT CT AI LOGO](https://raw.githubusercontent.com/creaddinscart/MINECRAFT_CT_AI/refs/heads/main/branding/logo.png)
 
 <h1 align="center">MINECRAFT_CT_AI</h1>
 
